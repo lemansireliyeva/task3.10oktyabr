@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<title>Discover Azerbaijan</title>
+
+<style>
+body{
+    margin: 10px;
+    font-family: sans-serif;
+    background: #fdfdfd;
+    color: #333;
+}
+
+.hero{
+    height: 200px;
+    background: #b49378;
+    text-align: center;
+    padding-top: 50px;
+    color: white;
+    border-bottom: 3px solid red;
+}
+
+.hero h1{
+    margin-bottom: 5px;
+}
+
+nav{
+    background: #162734;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 12px;
+}
+
+main{
+    width: 600px;
+    margin: 20px auto;
+}
+
+.section-title{
+    color: #27556e;
+    font-size: 14px;
+    border-bottom: 2px solid #28a9c2;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.cards{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.card{
+    width: 33%;
+    padding: 10px;
+    background: white;
+    border: 2px solid #2caac2;
+}
+
+.card:nth-child(2){
+    border: 2px dashed red;
+}
+
+.card:nth-child(3){
+    border: 3px solid green;
+}
+
+.card h3{
+    font-size: 12px;
+    margin-top: 0;
+}
+
+.card p{
+    font-size: 9px;
+}
+
+.badge{
+    background: #333;
+    color: white;
+    font-size: 8px;
+    padding: 2px 5px;
+}
+
+.note{
+    background: #e1f5fe;
+    padding: 8px;
+    font-size: 10px;
+    margin-top: 10px;
+    border-left: 3px solid cyan;
+}
+
+.warning{
+    background: #fffde7;
+    padding: 8px;
+    font-size: 10px;
+    margin-top: 5px;
+    border-left: 3px solid yellow;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.demo{
+    height: 35px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    border: 1px solid black;
+}
+
+.dotted { border: 2px dotted green; }
+.dashed { border: 2px dashed green; }
+.solid  { border: 2px solid green; }
+.double { border: 4px double gray; }
+.groove { border: 3px groove green; }
+.ridge  { border: 3px ridge green; }
+.inset  { border: 3px inset lightgreen; }
+.outset { border: 3px outset lightgreen; }
+
+.color-row{
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.color{
+    width: 16%;
+    height: 60px;
+    color: white;
+    font-size: 8px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.tomato { background: tomato; }
+.hex    { background: #0092bc; }
+.rgb    { background: rgb(0,175,80); }
+.hsl    { background: hsl(350, 80%, 45%); }
+.rgba   { background: rgba(0,0,0,0.5); }
+.hsla   { background: hsla(210,50%,50%,0.3); color: black; }
+
+.flag{
+    width: 150px;
+    height: 80px;
+    margin-top: 10px;
+}
+.f-blue { background: blue; height: 33%; }
+.f-red { background: red; height: 33%; }
+.f-green { background: green; height: 34%; }
+
+.code-box{
+    padding: 10px;
+    font-size: 10px;
+    margin-top: 8px;
+}
+.external { background: #e0f7fa; border: 1px solid cyan; }
+.internal { background: green; color: white; }
+.inline   { background: purple; color: white; border: 2px dotted yellow; }
+
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>Discover Azerbaijan</h1>
+    <p>The Land of Fire — a CSS travel guide</p>
+</div>
+
+<nav>
+    <a href="#">Destinations</a>
+    <a href="#">Border Gallery</a>
+    <a href="#">Color Lab</a>
+    <a href="#">Background Lab</a>
+    <a href="#">How To</a>
+</nav>
+
+<main>
+    <h2 class="section-title">Top Destinations</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Baku</h3>
+            <p>The capital on the Caspian Sea, famous for the Flame Towers and the Old City.</p>
+            <span class="badge">Capital</span>
+        </div>
+        <div class="card">
+            <h3>Sheki</h3>
+            <p>Home of the Khan's Palace with its beautiful shebeke stained-glass windows.</p>
+            <span class="badge">History</span>
+        </div>
+        <div class="card">
+            <h3>Gabala</h3>
+            <p>Green mountains, lakes and cable cars at the foot of the Greater Caucasus.</p>
+            <span class="badge">Nature</span>
+        </div>
+    </div>
+
+    <div class="note">
+        <strong>Note:</strong> Best time to visit is from April to June or September to October.
+    </div>
+    <div class="warning">
+        <strong>Warning:</strong> Mountain roads can be closed in winter — check before you travel!
+    </div>
+
+    <h2 class="section-title">Border Style Gallery</h2>
+    <div class="gallery">
+        <div class="demo dotted">dotted</div>
+        <div class="demo dashed">dashed</div>
+        <div class="demo solid">solid</div>
+        <div class="demo double">double</div>
+        <div class="demo groove">groove</div>
+        <div class="demo ridge">ridge</div>
+        <div class="demo inset">inset</div>
+        <div class="demo outset">outset</div>
+    </div>
+
+    <h2 class="section-title">Color Lab</h2>
+    <div class="color-row">
+        <div class="color tomato">tomato</div>
+        <div class="color hex">HEX</div>
+        <div class="color rgb">RGB</div>
+        <div class="color hsl">HSL</div>
+        <div class="color rgba">RGBA</div>
+        <div class="color hsla">HSLA</div>
+    </div>
+
+    <div style="font-size: 11px; font-weight: bold; margin-top: 10px; color: #27556e;">Azerbaijan Flag</div>
+    <div class="flag">
+        <div class="f-blue"></div>
+        <div class="f-red"></div>
+        <div class="f-green"></div>
+    </div>
+
+    <h2 class="section-title">Three Ways to Insert CSS</h2>
+    <div class="code-box external">
+        I am styled by the <strong>external style sheet.</strong>
+    </div>
+    <div class="code-box internal">
+        I am styled by the <strong>internal &lt;style&gt; element.</strong>
+    </div>
+    <div class="code-box inline">
+        I am styled by an <strong>inline style attribute.</strong>
+    </div>
+</main>
+
+</body>
+</html>
